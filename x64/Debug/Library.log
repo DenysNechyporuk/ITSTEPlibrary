@@ -1,0 +1,5 @@
+﻿  functions.cpp
+  main.cpp
+F:\ITSTEP\C++\08\Library\main.cpp(3,6): warning C4326: return type of 'main' should be 'int' instead of 'void'
+  Generating Code...
+  Library.vcxproj -> F:\ITSTEP\C++\08\x64\Debug\Library.exe
